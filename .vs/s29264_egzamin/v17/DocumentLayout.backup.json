@@ -5,6 +5,114 @@
     {
       "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\services\\visitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:services\\visitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\services\\interfaces\\ivisitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:services\\interfaces\\ivisitservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\services\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:services\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\repositories\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:repositories\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\repositories\\visitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:repositories\\visitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\repositories\\schedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:repositories\\schedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\repositories\\interfaces\\ivisitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:repositories\\interfaces\\ivisitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\repositories\\interfaces\\ischedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:repositories\\interfaces\\ischedulerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\repositories\\interfaces\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:repositories\\interfaces\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\repositories\\interfaces\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:repositories\\interfaces\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\models\\visit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:models\\visit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\middlewares\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:middlewares\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\exceptions\\conflictexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:exceptions\\conflictexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\exceptions\\appexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:exceptions\\appexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\dtos\\visititemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:dtos\\visititemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\dtos\\patientdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:dtos\\patientdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\dtos\\createvisitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:dtos\\createvisitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\controllers\\visitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:controllers\\visitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|c:\\users\\s29264\\desktop\\s29264_egzamin\\s29264_egzamin\\controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{122213F2-EDCA-4418-A699-56A4844AC4D2}|s29264_egzamin.csproj|solutionrelative:controllers\\patientscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +122,177 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 13,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Visit.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Models\\Visit.cs",
+              "RelativeDocumentMoniker": "Models\\Visit.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Models\\Visit.cs",
+              "RelativeToolTip": "Models\\Visit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:33:01.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IDoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IDoctorRepository.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\Interfaces\\IDoctorRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IDoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:08:44.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\Interfaces\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IPatientRepository.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\Interfaces\\IPatientRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:08:07.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IScheduleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\Interfaces\\IScheduleRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IScheduleRepository.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\Interfaces\\IScheduleRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IScheduleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:10:21.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IVisitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\Interfaces\\IVisitRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IVisitRepository.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\Interfaces\\IVisitRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IVisitRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:09:29.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\DoctorRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\DoctorRepository.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\DoctorRepository.cs",
+              "RelativeToolTip": "Repositories\\DoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:34:57.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\PatientRepository.cs",
+              "RelativeToolTip": "Repositories\\PatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:10:46.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ScheduleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\ScheduleRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ScheduleRepository.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\ScheduleRepository.cs",
+              "RelativeToolTip": "Repositories\\ScheduleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:21:20.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VisitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\VisitRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\VisitRepository.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Repositories\\VisitRepository.cs",
+              "RelativeToolTip": "Repositories\\VisitRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:16:37.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Services\\Interfaces\\IPatientService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IPatientService.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Services\\Interfaces\\IPatientService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:23:50.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IVisitService.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Services\\Interfaces\\IVisitService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IVisitService.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Services\\Interfaces\\IVisitService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IVisitService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:23:54.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Services\\PatientService.cs",
+              "RelativeDocumentMoniker": "Services\\PatientService.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Services\\PatientService.cs",
+              "RelativeToolTip": "Services\\PatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:24:58.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VisitService.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Services\\VisitService.cs",
+              "RelativeDocumentMoniker": "Services\\VisitService.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Services\\VisitService.cs",
+              "RelativeToolTip": "Services\\VisitService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:25:25.817Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,9 +301,191 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-05T08:21:22.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-05T08:35:38.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Schedule.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Models\\Schedule.cs",
+              "RelativeDocumentMoniker": "Models\\Schedule.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Models\\Schedule.cs",
+              "RelativeToolTip": "Models\\Schedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:33:19.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Models\\Patient.cs",
+              "RelativeToolTip": "Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:32:54.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "Models\\Doctor.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Models\\Doctor.cs",
+              "RelativeToolTip": "Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:33:10.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ErrorHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "Middlewares\\ErrorHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Middlewares\\ErrorHandlingMiddleware.cs",
+              "RelativeToolTip": "Middlewares\\ErrorHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:31:52.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:32:45.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ConflictException.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Exceptions\\ConflictException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\ConflictException.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Exceptions\\ConflictException.cs",
+              "RelativeToolTip": "Exceptions\\ConflictException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:32:57.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppException.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Exceptions\\AppException.cs",
+              "RelativeDocumentMoniker": "Exceptions\\AppException.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Exceptions\\AppException.cs",
+              "RelativeToolTip": "Exceptions\\AppException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:32:35.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "VisitItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\DTOs\\VisitItemDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\VisitItemDto.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\DTOs\\VisitItemDto.cs",
+              "RelativeToolTip": "DTOs\\VisitItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:07:06.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PatientDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\DTOs\\PatientDetailsDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\PatientDetailsDto.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\DTOs\\PatientDetailsDto.cs",
+              "RelativeToolTip": "DTOs\\PatientDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:06:25.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateVisitDto.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\DTOs\\CreateVisitDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateVisitDto.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\DTOs\\CreateVisitDto.cs",
+              "RelativeToolTip": "DTOs\\CreateVisitDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:07:42.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowCkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T08:36:36.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "VisitsController.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Controllers\\VisitsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VisitsController.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Controllers\\VisitsController.cs",
+              "RelativeToolTip": "Controllers\\VisitsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:30:56.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PatientsController.cs",
+              "DocumentMoniker": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Controllers\\PatientsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PatientsController.cs",
+              "ToolTip": "C:\\Users\\s29264\\Desktop\\s29264_egzamin\\s29264_egzamin\\Controllers\\PatientsController.cs",
+              "RelativeToolTip": "Controllers\\PatientsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T09:30:07.566Z",
               "EditorCaption": ""
             }
           ]

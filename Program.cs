@@ -1,4 +1,11 @@
 
+using Microsoft.EntityFrameworkCore;
+using s29264_egzamin.Data;
+using s29264_egzamin.Repositories;
+using s29264_egzamin.Repositories.Interfaces;
+using s29264_egzamin.Services;
+using s29264_egzamin.Services.Interfaces;
+
 namespace s29264_egzamin
 {
     public class Program
@@ -7,16 +14,22 @@ namespace s29264_egzamin
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to the container.
+            builder.Services.AddScoped<IPatientRepository, PatientRepository>();
+            builder.Services.AddScoped<IDoctorRepository, DoctorRepository>();
+            builder.Services.AddScoped<IVisitRepository, VisitRepository>();
+            builder.Services.AddScoped<IScheduleRepository, ScheduleRepository>();
 
+            builder.Services.AddScoped<IPatientService, PatientService>();
+            builder.Services.AddScoped<IVisitService, VisitService>();
+
+            builder.Services.AddDbContext<AppDbContext>(options =>
+                options.UseSqlServer(builder.Configuration.GetConnectionString("Default")));
             builder.Services.AddControllers();
-            // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
 
             var app = builder.Build();
 
-            // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())
             {
                 app.UseSwagger();

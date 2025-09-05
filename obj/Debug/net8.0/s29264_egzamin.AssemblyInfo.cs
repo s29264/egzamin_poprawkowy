@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("s29264_egzamin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17e55faadffce1bbf00883829ee7386e48d7ea3e")]
 [assembly: System.Reflection.AssemblyProductAttribute("s29264_egzamin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("s29264_egzamin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
