@@ -1,0 +1,6 @@
+@s29264_egzamin_HostAddress = http://localhost:5222
+
+GET {{s29264_egzamin_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
